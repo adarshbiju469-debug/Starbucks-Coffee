@@ -1,0 +1,10 @@
+# OS / System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & Temp
+*.log
+node_modules/
+.idea/
+.vscode/

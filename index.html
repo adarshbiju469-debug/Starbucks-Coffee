@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Section — Imagination & Craft</title>
+    <meta name="description" content="Be in touch with your imagination. Bringing ideas to life through smooth interactive canvas experience.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Remix Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-black text-white overflow-x-hidden font-sans select-none">
+
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="starbucks-logo-glow">
+                <div class="orb-icon">
+                    <i class="ri-sparkling-fill glow-sparkle"></i>
+                </div>
+            </div>
+            <h2 class="loader-title">IMAGINATION</h2>
+            <p class="loader-subtitle">Loading Frame Experience...</p>
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <span id="progress-text" class="progress-text">0%</span>
+        </div>
+    </div>
+
+    <!-- Top Header Navigation -->
+    <header class="header-nav">
+        <div class="header-container">
+            <!-- Center Nav Links - Desktop -->
+            <nav class="nav-menu">
+                <button class="nav-item active" data-nav="Features">Features</button>
+                <button class="nav-item" data-nav="Workflows">Workflows</button>
+                <button class="nav-item" data-nav="Testimonials">Testimonials</button>
+                <button class="nav-item" data-nav="Our Vision">Our Vision</button>
+                <button class="nav-item" data-nav="Contact">Contact</button>
+            </nav>
+
+            <!-- Right CTA Button -->
+            <div class="header-cta-wrap">
+                <button id="open-waitlist-nav" class="btn-pill-glass">
+                    <span>Join the waitlist</span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-toggle" class="mobile-toggle-btn" aria-label="Toggle Menu">
+                <i class="ri-menu-line" id="mobile-toggle-icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-drawer" class="mobile-drawer hidden">
+            <button class="mobile-nav-item" data-nav="Features">Features</button>
+            <button class="mobile-nav-item" data-nav="Workflows">Workflows</button>
+            <button class="mobile-nav-item" data-nav="Testimonials">Testimonials</button>
+            <button class="mobile-nav-item" data-nav="Our Vision">Our Vision</button>
+            <button class="mobile-nav-item" data-nav="Contact">Contact</button>
+            <button id="open-waitlist-mobile" class="btn-mobile-waitlist">
+                Join the waitlist
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section Container (Canvas Background + UI Overlays) -->
+    <section id="hero-section" class="hero-scroll-container">
+        <div class="sticky-canvas-wrapper">
+            <!-- 190 Frame Animation Canvas -->
+            <canvas id="hero-canvas"></canvas>
+            <div class="canvas-overlay-dark"></div>
+
+            <!-- Main Hero Foreground Content -->
+            <div class="hero-content-container">
+                <div class="hero-center-left">
+                    <!-- Main Headline -->
+                    <h1 class="hero-headline">
+                        Be in touch with
+                        <br />
+                        your <span class="font-serif-italic">imagination</span>
+                    </h1>
+
+                    <!-- Subtitle Paragraph -->
+                    <p class="hero-paragraph">
+                        Our work begins where imagination sparks: we shape ideas that don't exist yet and bring them to life through the power of AI.
+                    </p>
+
+                    <!-- Action Button -->
+                    <div class="hero-action-box">
+                        <button id="open-readmore-btn" class="btn-readmore">
+                            <span>Read more</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Bottom Section: Quote on Left + Horizontal Accent Line on Right -->
+                <div class="hero-bottom-bar">
+                    <div class="bottom-quote">
+                        <p>
+                            Imagination sparks possibility. AI turns those sparks into reality. Together, they shape the future of creation.
+                        </p>
+                    </div>
+                    <div class="bottom-divider"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Read More Modal -->
+    <div id="readmore-modal" class="modal-backdrop hidden">
+        <div class="modal-card max-w-2xl">
+            <div class="modal-glow"></div>
+
+            <button id="close-readmore-btn" class="modal-close-btn">
+                <i class="ri-close-line"></i>
+            </button>
+
+            <div class="modal-badge-row">
+                <div class="sparkle-icon-box">
+                    <i class="ri-sparkling-fill"></i>
+                </div>
+                <span class="modal-badge-text">Vision &amp; Manifesto</span>
+            </div>
+
+            <h2 class="modal-title">
+                Where human imagination meets <span class="font-serif-italic">artificial intelligence</span>
+            </h2>
+
+            <div class="modal-body-text">
+                <p>
+                    Our work begins where imagination sparks: we shape ideas that don't exist yet and bring them to life through the power of generative AI.
+                </p>
+                <p>
+                    We believe that technology should not replace the creative spark, but amplify it—turning abstract thoughts, ethereal dreams, and quiet intuitions into vivid tangible realities.
+                </p>
+                <p class="quote-sub">
+                    Imagination sparks possibility. AI turns those sparks into reality. Together, they shape the future of creation.
+                </p>
+            </div>
+
+            <div class="modal-footer-row">
+                <button id="back-to-hero-btn" class="btn-modal-secondary">
+                    Back to Hero
+                </button>
+                <button id="open-waitlist-from-readmore" class="btn-modal-primary">
+                    <span>Join the Waitlist</span>
+                    <i class="ri-arrow-right-line"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Waitlist Modal -->
+    <div id="waitlist-modal" class="modal-backdrop hidden">
+        <div class="modal-card max-w-md">
+            <div class="modal-glow"></div>
+
+            <button id="close-waitlist-btn" class="modal-close-btn">
+                <i class="ri-close-line"></i>
+            </button>
+
+            <div id="waitlist-form-container">
+                <div class="modal-badge-row">
+                    <div class="sparkle-icon-box">
+                        <i class="ri-sparkling-fill"></i>
+                    </div>
+                    <span class="modal-badge-text">Early Access</span>
+                </div>
+
+                <h3 class="modal-title text-2xl">Join the waitlist</h3>
+                <p class="modal-subtext">
+                    Be among the first to experience the future of AI-driven creative imagination.
+                </p>
+
+                <form id="waitlist-form" class="space-y-4">
+                    <div class="form-group">
+                        <label for="email-input" class="form-label">Email Address</label>
+                        <input
+                            id="email-input"
+                            type="email"
+                            required
+                            placeholder="name@domain.com"
+                            class="form-input"
+                        />
+                    </div>
+
+                    <button type="submit" class="btn-submit-waitlist">
+                        Request Access
+                    </button>
+                </form>
+            </div>
+
+            <!-- Submitted State -->
+            <div id="waitlist-success-container" class="success-state hidden">
+                <div class="success-icon-box">
+                    <i class="ri-check-line"></i>
+                </div>
+                <h3 class="modal-title text-xl">You're on the list!</h3>
+                <p class="modal-subtext">
+                    We've reserved your spot. We'll notify <span id="confirmed-email" class="text-white font-medium"></span> as soon as access opens.
+                </p>
+                <button id="close-success-btn" class="btn-modal-secondary">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
